@@ -2,7 +2,7 @@
 
 Level 02 - Intermediate
 * [Students' Name and Hobbies Data](https://github.com/techkaro-circle/JS-Arrays-and-Objects-Tasks/wiki/Students'-Names-and-Hobbies-Data)
-* Students Extensive Data
+* [Extensive Student Data](https://github.com/techkaro-circle/JS-Arrays-and-Objects-Tasks/wiki/Extensive-Student-Data-Task)
 * Videos Data
 
 

@@ -1,26 +1,42 @@
-# Welcome to the JS-Arrays-and-Objects-Tasks Wiki!
+# Welcome to the JS-Arrays-and-Objects-Tasks Wiki! This is the Basic level. Once you complete the Basic level, move on to intermediate level. Good luck.
 
-Following are some practice tasks for Arrays and Objects. They are a bit advance level so make sure you have good grip on Arrays and objects. Good Luck! :) 
+Question # 4
+Given an array of students:
 
-## Practice Task 1
-### The Recipe Card
-Never forget another recipe!
+let students = [
+    {
+        name: "Amna",
+        hobbies: ["eating", "cooking"]
+    },
+    {
+        name: "Daniyal",
+        hobbies: ["arts", "shopping"]
+    },
+    {
+        name: "Fahad",
+        hobbies: ["coding", "cooking"]
+    },
+    {
+        name: "Hajra",
+        hobbies: ["sleep", "reading"]
+    }
+];
 
-Create an object to hold information on your favorite recipe. It should have properties for title (a string), servings (a number), and ingredients (an array of strings).
-On separate lines (one console.log statement for each), log the recipe information so it looks like:
-Mole
-Serves: 2
-Ingredients:
-cinnamon
-cumin
-cocoa
+Print the following to the console:
 
-## Practice Task 2
-### The Reading List
-Keep track of which books you read and which books you want to read!
-
-Create an array of objects, where each object describes a book and has properties for the title (a string), author (a string), and alreadyRead (a boolean indicating if you read it yet).
-Iterate through the array of books. For each book, log the book title and book author like so: "The Hobbit by J.R.R. Tolkien".
-Now use an if/else statement to change the output depending on whether you read it yet or not. If you read it, log a string like 'You already read "The Hobbit" by J.R.R. Tolkien', and if not, log a string like 'You still need to read "The Lord of the Rings" by J.R.R. Tolkien.'
-
-
+Console Output:
+Hobbies of Amna
+1. eating
+2. cooking
+ 
+Hobbies of Daniyal
+1. arts
+2. shopping
+ 
+Hobbies of Fahad
+1. coding
+2. cooking
+ 
+Hobbies of Hajra
+1. sleep
+2. reading

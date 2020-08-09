@@ -95,10 +95,12 @@ Given this array of Students
 > NOTE: There should be no repetition in code!
 ***
 1. Print each student in this format:
+
     Name: Amna
     Gender: Female
     City: Karachi
     Score: 56 marks
+
 ***
 2. Print names of female students only.
 ***

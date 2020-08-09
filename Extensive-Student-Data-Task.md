@@ -96,10 +96,10 @@ Given this array of Students
 ***
 1. Print each student in this format:
 
-    Name: Amna
-    Gender: Female
-    City: Karachi
-    Score: 56 marks
+         Name: Amna
+         Gender: Female
+         City: Karachi
+         Score: 56 marks
 
 ***
 2. Print names of female students only.
@@ -111,20 +111,22 @@ Given this array of Students
 5. Print names of eligible students only (students who have internet and live in Karachi are eligible)
 ***
 6 Print address of each student in this format:
-    Amna's address:
-    Gulistan-e-Johar in Karachi, Pakistan
+
+         Amna's address:
+         Gulistan-e-Johar in Karachi, Pakistan
+
 ***
 7. Print names and phone number of students who have Ufone.
 ***
 8. Students who have a job or a class are placed in Group B. Print the names of students in Group A, and in Group B, in the below format:
 
-     Group A:  name1, name2
-     Group B:  name3, name4, name5
+          Group A:  name1, name2
+          Group B:  name3, name4, name5
 
 ***
 9. Print age of each student in the below format:
 
-     Amna's age is 29 years
+         Amna's age is 29 years
 
 ***
 10. Print the name of the oldest student

@@ -42,12 +42,13 @@ Use this array of Youtube videos (You can add more video Object to this array):
 ***
 
 2. Print each video in this format:
-        Title: Photoshop tutorial
-        Length: 70 minutes
-        Category: Education
-        Views: 4,700
-        Uploaded On: 22-July-2019
-        Rating: 
+
+              Title: Photoshop tutorial
+              Length: 70 minutes
+              Category: Education
+              Views: 4,700
+              Uploaded On: 22-July-2019
+              Rating: 
 ***
 
 3. Print titles of all short ( less than 3 minutes ) videos.
